@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes – Tasty Bites</title>
+  <meta name="description" content="Browse Indian, Italian, Desserts and Healthy recipes.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽</text></svg>">
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Tasty<span>Bites</span> 🍽</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="recipes.html">Recipes</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-hero">
+  <span class="section-label">🍳 All Recipes</span>
+  <h1>Discover Your Next Favourite Dish</h1>
+  <p>Filter by cuisine or search by name — every recipe includes ingredients and step-by-step instructions.</p>
+</div>
+
+<section>
+  <!-- SEARCH -->
+  <div class="search-wrap reveal">
+    <input type="text" id="searchInput" placeholder="Search recipes, e.g. 'Butter Chicken'…">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <!-- CATEGORY FILTER -->
+  <div class="categories-bar reveal">
+    <button class="cat-btn active" data-cat="all">All Recipes</button>
+    <button class="cat-btn" data-cat="indian">🍛 Indian</button>
+    <button class="cat-btn" data-cat="italian">🍝 Italian</button>
+    <button class="cat-btn" data-cat="desserts">🍰 Desserts</button>
+    <button class="cat-btn" data-cat="healthy">🥗 Healthy</button>
+  </div>
+
+  <div class="cards-grid" id="recipesGrid"></div>
+</section>
+
+<!-- RECIPE DETAIL MODAL -->
+<div class="recipe-detail" id="recipeDetail">
+  <div class="detail-card">
+    <button class="detail-close" onclick="closeDetail()">✕</button>
+    <img class="detail-img" src="" alt="">
+    <div class="detail-body">
+      <h2 class="detail-name"></h2>
+      <div class="detail-meta"></div>
+      <div class="detail-cols">
+        <div>
+          <h3>Ingredients</h3>
+          <ul class="detail-ingredients"></ul>
+        </div>
+        <div>
+          <h3>Method</h3>
+          <ol class="steps-list detail-steps"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="color:#F4A823;display:inline-flex">TastyBites 🍽</div>
+      <p>A passion project built for home cooks everywhere.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Cuisines</h4>
+      <ul>
+        <li><a href="recipes.html?cat=indian">Indian</a></li>
+        <li><a href="recipes.html?cat=italian">Italian</a></li>
+        <li><a href="recipes.html?cat=desserts">Desserts</a></li>
+        <li><a href="recipes.html?cat=healthy">Healthy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Tasty Bites. Made with ❤️ and lots of butter.</span>
+    <span>Built for GitHub Pages · Netlify</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+<script>
+  // Apply URL query param filter
+  const params = new URLSearchParams(location.search);
+  const cat = params.get('cat');
+  if (cat) {
+    activeCategory = cat;
+    document.querySelectorAll('.cat-btn').forEach(b => {
+      b.classList.toggle('active', b.dataset.cat === cat);
+    });
+    filterRecipes();
+  }
+</script>
+</body>
+</html>

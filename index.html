@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Bites – Recipe Hub</title>
+  <meta name="description" content="Discover delicious recipes from around the world. Indian, Italian, Desserts, and Healthy food.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽</text></svg>">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">Tasty<span>Bites</span> 🍽</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="recipes.html">Recipes</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-float"></div>
+  <div class="hero-float"></div>
+  <div class="hero-content">
+    <span class="hero-badge">🌿 Fresh · Flavourful · Simple</span>
+    <h1>Cook with <em>Passion,</em> Eat with Joy</h1>
+    <p>Explore hundreds of handpicked recipes — from hearty Indian classics to light healthy bowls. Your next favourite dish is just a scroll away.</p>
+    <div class="hero-cta">
+      <a href="recipes.html" class="btn-primary">Browse Recipes →</a>
+      <a href="about.html" class="btn-secondary">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO STRIP -->
+<div class="intro-strip">
+  <div>
+    <h2>A Kitchen Built on <em>Love</em> & Flavour</h2>
+    <p>Tasty Bites is your go-to recipe hub for home cooks. We bring together simple techniques, quality ingredients, and the joy of sharing meals with those you love.</p>
+    <div class="stats-row">
+      <div class="stat"><strong>50+</strong><span>Recipes</span></div>
+      <div class="stat"><strong>4</strong><span>Cuisines</span></div>
+      <div class="stat"><strong>10k+</strong><span>Happy Cooks</span></div>
+    </div>
+  </div>
+  <div class="intro-img">
+    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80" alt="Cooking together" loading="lazy">
+  </div>
+</div>
+
+<!-- FEATURED RECIPES -->
+<section>
+  <div class="section-header reveal">
+    <span class="section-label">⭐ Hand-Picked</span>
+    <h2 class="section-title">Featured Recipes</h2>
+    <p class="section-sub">Our most-loved dishes — tried, tested, and absolutely delicious.</p>
+  </div>
+  <div class="cards-grid" id="featuredGrid"></div>
+  <div style="text-align:center;margin-top:40px">
+    <a href="recipes.html" class="btn-primary">View All Recipes →</a>
+  </div>
+</section>
+
+<!-- CATEGORY TEASER -->
+<section style="background:var(--cream)">
+  <div class="section-header center reveal">
+    <span class="section-label">🗂 Browse By</span>
+    <h2 class="section-title">Explore Cuisines</h2>
+    <p class="section-sub">From the spice routes of India to the trattorias of Rome — find your flavour.</p>
+  </div>
+  <div class="cards-grid reveal">
+    <a href="recipes.html?cat=indian" class="recipe-card" style="text-decoration:none">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" alt="Indian" loading="lazy">
+        <span class="card-tag">Indian</span>
+      </div>
+      <div class="card-body">
+        <h3>Indian Cuisine</h3>
+        <p>Bold spices, rich gravies, aromatic biryanis — the world's most diverse kitchen.</p>
+      </div>
+    </a>
+    <a href="recipes.html?cat=italian" class="recipe-card" style="text-decoration:none">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Italian" loading="lazy">
+        <span class="card-tag">Italian</span>
+      </div>
+      <div class="card-body">
+        <h3>Italian Cuisine</h3>
+        <p>Pasta, pizza, and gelato — Italian cooking celebrates simplicity at its finest.</p>
+      </div>
+    </a>
+    <a href="recipes.html?cat=desserts" class="recipe-card" style="text-decoration:none">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80" alt="Desserts" loading="lazy">
+        <span class="card-tag">Desserts</span>
+      </div>
+      <div class="card-body">
+        <h3>Desserts</h3>
+        <p>Life is sweet — explore our indulgent cakes, puddings, and frozen treats.</p>
+      </div>
+    </a>
+    <a href="recipes.html?cat=healthy" class="recipe-card" style="text-decoration:none">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Healthy" loading="lazy">
+        <span class="card-tag">Healthy</span>
+      </div>
+      <div class="card-body">
+        <h3>Healthy Food</h3>
+        <p>Nourish your body with vibrant bowls, salads, and clean wholesome meals.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="video-section">
+  <div class="section-header center reveal">
+    <span class="section-label">🎬 Watch & Learn</span>
+    <h2 class="section-title">Cooking in Action</h2>
+    <p class="section-sub">Watch professional techniques to level up your home cooking game.</p>
+  </div>
+  <div class="video-wrap reveal">
+    <iframe src="https://www.youtube.com/embed/mhpay27tWYI" title="Cooking video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <div class="section-header center reveal">
+    <span class="section-label">📸 Gallery</span>
+    <h2 class="section-title">Food That Looks As Good As It Tastes</h2>
+  </div>
+  <div class="gallery-grid reveal">
+    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=400&q=80" alt="food" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&q=80" alt="food" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80" alt="food" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" alt="food" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=400&q=80" alt="food" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="food" loading="lazy">
+  </div>
+</section>
+
+<!-- RECIPE DETAIL MODAL -->
+<div class="recipe-detail" id="recipeDetail">
+  <div class="detail-card">
+    <button class="detail-close" onclick="closeDetail()">✕</button>
+    <img class="detail-img" src="" alt="">
+    <div class="detail-body">
+      <h2 class="detail-name"></h2>
+      <div class="detail-meta"></div>
+      <div class="detail-cols">
+        <div>
+          <h3>Ingredients</h3>
+          <ul class="detail-ingredients"></ul>
+        </div>
+        <div>
+          <h3>Method</h3>
+          <ol class="steps-list detail-steps"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="color:#F4A823;text-decoration:none;display:inline-flex">TastyBites 🍽</div>
+      <p>A passion project built for home cooks everywhere. Discover, cook, and share the joy of great food.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Cuisines</h4>
+      <ul>
+        <li><a href="recipes.html?cat=indian">Indian</a></li>
+        <li><a href="recipes.html?cat=italian">Italian</a></li>
+        <li><a href="recipes.html?cat=desserts">Desserts</a></li>
+        <li><a href="recipes.html?cat=healthy">Healthy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Tasty Bites. Made with ❤️ and lots of butter.</span>
+    <span>Built for GitHub Pages · Netlify</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
